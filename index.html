@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI AWS Cloud Match Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>☁️ AI Cloud Match Game ☁️</h1>
+        <p class="instructions">Turn your sound on! Match the correct AWS Service with its real-world analogy.</p>
+        
+        <div class="scoreboard">
+            <div>Matches: <span id="score">0</span> / 4</div>
+            <button id="reset-btn">Restart Game</button>
+        </div>
+
+        <div class="game-grid" id="game-grid"></div>
+
+        <div id="win-message" class="hidden">
+            <h2>🎉 You're a Cloud Certified Genius!</h2>
+            <p>You successfully matched all the foundational AWS services.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

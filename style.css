@@ -1,0 +1,110 @@
+:root {
+    --bg-dark: #0f172a;
+    --card-bg: #1e293b;
+    --aws-orange: #ff9900;
+    --text-white: #f8fafc;
+    --text-muted: #94a3b8;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    text-align: center;
+    max-width: 650px;
+    width: 100%;
+    padding: 20px;
+}
+
+h1 { color: var(--aws-orange); margin-bottom: 5px; }
+.instructions { color: var(--text-muted); margin-bottom: 25px; }
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e293b;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#reset-btn {
+    background-color: var(--aws-orange);
+    color: #000;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#reset-btn:hover { background-color: #ec8100; }
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    height: 120px;
+    border: 2px solid #334155;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    user-select: none;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: var(--aws-orange);
+}
+
+.card.selected {
+    background-color: #334155;
+    border-color: #38bdf8;
+}
+
+.card.matched {
+    background-color: #064e3b;
+    border-color: #10b981;
+    color: #a7f3d0;
+    pointer-events: none;
+    animation: pulse 0.4s ease-out;
+}
+
+#win-message {
+    margin-top: 30px;
+    background: rgba(16, 185, 129, 0.2);
+    border: 2px solid #10b981;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.hidden { display: none; }
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@media (max-width: 500px) {
+    .game-grid { grid-template-columns: repeat(2, 1fr); }
+}
