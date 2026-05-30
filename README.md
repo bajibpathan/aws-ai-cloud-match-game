@@ -11,11 +11,11 @@ An interactive, gamified static web application designed to help tech beginners 
 - **Responsive Web Design:** Built with mobile-first CSS Grid and Flexbox mechanics to look spectacular on desktops, tablets, and smartphones.
 
 ## 🛠️ Project Structure
-
+```bash
 ├── index.html       # The structure and layout of the game board
 ├── style.css        # Modern, responsive dark-mode UI styling and animations
 └── script.js       # Game logic, randomizing shuffle, and AI voice execution
-
+```
 ## 💻 Getting Started Locally
 
 Because this project uses JavaScript ES6 Modules (`import`/`export`), modern browsers restrict running it directly from a double-clicked local file due to CORS security policies.
